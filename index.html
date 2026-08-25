@@ -1,0 +1,1316 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farewell Y1n</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <style id="theme-vars">
+:root {
+  --farewell-background: #0a0a0f;
+  --farewell-foreground: #f5f0e8;
+  --farewell-card: #14141c;
+  --farewell-card-foreground: #f5f0e8;
+  --farewell-popover: #1a1a24;
+  --farewell-popover-foreground: #f5f0e8;
+  --farewell-primary: #e85d4e;
+  --farewell-primary-foreground: #0a0a0f;
+  --farewell-muted: #5a5a6a;
+  --farewell-muted-foreground: #a8a3b3;
+  --farewell-border: #333340;
+  --farewell-input: #1e1e28;
+  --farewell-ring: #e85d4e;
+  --farewell-radius-sm: 4px;
+  --farewell-radius-md: 8px;
+  --farewell-radius-lg: 12px;
+  --farewell-sunset-1: #e85d4e;
+  --farewell-sunset-2: #f4a261;
+  --farewell-sunset-3: #7b519d;
+  --farewell-gold: #d4a373;
+  --farewell-black: #0a0a0f;
+  --farewell-black-82: rgba(10, 10, 15, 0.82);
+  --farewell-black-65: rgba(10, 10, 15, 0.65);
+  --farewell-black-55: rgba(10, 10, 15, 0.55);
+  --farewell-black-35: rgba(10, 10, 15, 0.35);
+  --farewell-white: #f5f0e8;
+  --farewell-white-95: rgba(245, 240, 232, 0.95);
+  --farewell-white-92: rgba(245, 240, 232, 0.92);
+  --farewell-white-90: rgba(245, 240, 232, 0.9);
+  --farewell-white-85: rgba(245, 240, 232, 0.85);
+  --farewell-white-70: rgba(245, 240, 232, 0.7);
+  --farewell-white-65: rgba(245, 240, 232, 0.65);
+  --farewell-white-42: rgba(245, 240, 232, 0.42);
+  --farewell-white-40: rgba(245, 240, 232, 0.4);
+  --farewell-white-32: rgba(245, 240, 232, 0.32);
+  --farewell-white-15: rgba(245, 240, 232, 0.15);
+  --farewell-white-12: rgba(245, 240, 232, 0.12);
+  --farewell-white-08: rgba(245, 240, 232, 0.08);
+  --farewell-primary-85: rgba(232, 93, 78, 0.85);
+  --farewell-primary-45: rgba(232, 93, 78, 0.45);
+  --farewell-primary-20: rgba(232, 93, 78, 0.2);
+  --farewell-primary-18: rgba(232, 93, 78, 0.18);
+  --farewell-purple-32: rgba(123, 81, 157, 0.32);
+  --farewell-orange-28: rgba(232, 93, 78, 0.28);
+  --farewell-orange-12: rgba(244, 162, 97, 0.12);
+  --farewell-transparent: transparent;
+}
+
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.1/dist/index.global.js"></script>
+    <script src="https://unpkg.com/lucide@1.8.0/dist/umd/lucide.min.js"></script>
+    <style type="text/tailwindcss">
+  @theme inline {
+    --color-background: var(--farewell-background);
+    --color-foreground: var(--farewell-foreground);
+    --color-card: var(--farewell-card);
+    --color-card-foreground: var(--farewell-card-foreground);
+    --color-popover: var(--farewell-popover);
+    --color-popover-foreground: var(--farewell-popover-foreground);
+    --color-primary: var(--farewell-primary);
+    --color-primary-foreground: var(--farewell-primary-foreground);
+    --color-muted: var(--farewell-muted);
+    --color-muted-foreground: var(--farewell-muted-foreground);
+    --color-border: var(--farewell-border);
+    --color-input: var(--farewell-input);
+    --color-ring: var(--farewell-ring);
+    --radius-sm: var(--farewell-radius-sm);
+    --radius-md: var(--farewell-radius-md);
+    --radius-lg: var(--farewell-radius-lg);
+  }
+  @layer base {
+    body { background: var(--farewell-background); color: var(--farewell-foreground); }
+    td, th { @apply break-words; word-break: break-all; word-break: auto-phrase; }
+    th { @apply whitespace-nowrap; }
+  }
+    </style>
+    <style id="semantic-token-fallback">
+      .bg-background { background-color: var(--farewell-background); }
+      .text-background { color: var(--farewell-background); }
+      .border-background { border-color: var(--farewell-background); }
+      .ring-background { --tw-ring-color: var(--farewell-background); }
+      .bg-foreground { background-color: var(--farewell-foreground); }
+      .text-foreground { color: var(--farewell-foreground); }
+      .border-foreground { border-color: var(--farewell-foreground); }
+      .ring-foreground { --tw-ring-color: var(--farewell-foreground); }
+      .bg-card { background-color: var(--farewell-card); }
+      .text-card { color: var(--farewell-card); }
+      .border-card { border-color: var(--farewell-card); }
+      .ring-card { --tw-ring-color: var(--farewell-card); }
+      .bg-card-foreground { background-color: var(--farewell-card-foreground); }
+      .text-card-foreground { color: var(--farewell-card-foreground); }
+      .border-card-foreground { border-color: var(--farewell-card-foreground); }
+      .ring-card-foreground { --tw-ring-color: var(--farewell-card-foreground); }
+      .bg-popover { background-color: var(--farewell-popover); }
+      .text-popover { color: var(--farewell-popover); }
+      .border-popover { border-color: var(--farewell-popover); }
+      .ring-popover { --tw-ring-color: var(--farewell-popover); }
+      .bg-popover-foreground { background-color: var(--farewell-popover-foreground); }
+      .text-popover-foreground { color: var(--farewell-popover-foreground); }
+      .border-popover-foreground { border-color: var(--farewell-popover-foreground); }
+      .ring-popover-foreground { --tw-ring-color: var(--farewell-popover-foreground); }
+      .bg-primary { background-color: var(--farewell-primary); }
+      .text-primary { color: var(--farewell-primary); }
+      .border-primary { border-color: var(--farewell-primary); }
+      .ring-primary { --tw-ring-color: var(--farewell-primary); }
+      .bg-primary-foreground { background-color: var(--farewell-primary-foreground); }
+      .text-primary-foreground { color: var(--farewell-primary-foreground); }
+      .border-primary-foreground { border-color: var(--farewell-primary-foreground); }
+      .ring-primary-foreground { --tw-ring-color: var(--farewell-primary-foreground); }
+      .bg-muted { background-color: var(--farewell-muted); }
+      .text-muted { color: var(--farewell-muted); }
+      .border-muted { border-color: var(--farewell-muted); }
+      .ring-muted { --tw-ring-color: var(--farewell-muted); }
+      .bg-muted-foreground { background-color: var(--farewell-muted-foreground); }
+      .text-muted-foreground { color: var(--farewell-muted-foreground); }
+      .border-muted-foreground { border-color: var(--farewell-muted-foreground); }
+      .ring-muted-foreground { --tw-ring-color: var(--farewell-muted-foreground); }
+      .bg-border { background-color: var(--farewell-border); }
+      .text-border { color: var(--farewell-border); }
+      .border-border { border-color: var(--farewell-border); }
+      .ring-border { --tw-ring-color: var(--farewell-border); }
+      .bg-input { background-color: var(--farewell-input); }
+      .text-input { color: var(--farewell-input); }
+      .border-input { border-color: var(--farewell-input); }
+      .ring-input { --tw-ring-color: var(--farewell-input); }
+      .bg-ring { background-color: var(--farewell-ring); }
+      .text-ring { color: var(--farewell-ring); }
+      .border-ring { border-color: var(--farewell-ring); }
+      .ring-ring { --tw-ring-color: var(--farewell-ring); }
+    </style>
+    <style>
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+      [data-icon] {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        -webkit-mask-size: contain;
+        mask-size: contain;
+        -webkit-mask-repeat: no-repeat;
+        mask-repeat: no-repeat;
+        -webkit-mask-position: center;
+        mask-position: center;
+        background-color: currentColor;
+      }
+    </style>
+</head>
+<body>
+    <div id="app">
+        <video id="bg-video" class="bg-video" src="assets/bg.mp4" muted playsinline preload="auto"></video>
+        <div class="dark-overlay"></div>
+        <div class="vignette"></div>
+        <div class="grain"></div>
+
+        <div class="line-text" id="line-text"></div>
+
+        <div class="final-text" id="final-text">
+            <div class="fr-line">Je t'ai aimé,<br>mais je suis désolé</div>
+        </div>
+
+        <div class="crash-screen" id="start-overlay">
+            <div class="bsod-body">
+                <div class="bsod-emoji">:(</div>
+                <div class="bsod-message">we've met some critical issues</div>
+                <div class="bsod-sub">the system has encountered a problem and needs to say goodbye</div>
+                <div class="bsod-progress">0% complete</div>
+                <div class="bsod-hint">best experienced on a computer with headphones</div>
+            </div>
+            <div class="bsod-footer">
+                <button class="bsod-continue" id="start-btn">
+                    <span>continue</span>
+                    <svg viewBox="0 0 24 24" fill="currentColor" class="arrow-icon">
+                        <polygon points="4 2 16 12 4 22 4 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="farewell-screen" id="farewell-screen">
+            <div class="farewell-text">farewell</div>
+        </div>
+
+        <div class="confirm-dialog" id="confirm-dialog">
+            <div class="confirm-box">
+                <div class="confirm-text">this move cannot be recovered, are you sure?</div>
+                <div class="confirm-actions">
+                    <button class="confirm-yes" id="confirm-yes">yes</button>
+                    <button class="confirm-no" id="confirm-no">no</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="final-crash" id="final-crash">
+            <div class="final-crash-emoji">:(</div>
+            <div class="final-crash-msg">your pc ran into a problem and needs to say goodbye</div>
+            <div class="final-crash-sub">we are collecting some error info, then we will just stop</div>
+            <div class="final-crash-progress" id="final-crash-progress">0% complete</div>
+            <div class="final-crash-stop">stop code: FAREWELL_TOO_LATE</div>
+        </div>
+
+        <div class="code-screen" id="code-screen">
+            <div class="code-content" id="code-content"></div>
+            <div class="code-cursor" id="code-cursor">_</div>
+        </div>
+    </div>
+
+    <audio id="bg-music" src="assets/mysong.m4a" preload="auto"></audio>
+
+    <audio id="zap-audio" src="assets/zap.m4a" preload="auto"></audio>
+
+    <audio id="white-noise" loop preload="auto"></audio>
+    <audio id="ocean" loop preload="auto"></audio>
+
+    <script>
+        const CONFIG = {
+            creatorKey: 'fireworks',
+            storageKey: 'farewell_y1n_viewed'
+        };
+
+        const LINES = [
+            'Dear Y1n,',
+            'thank u for letting me like u,',
+            'when I finally reached this summer,',
+            'only to find us walking apart,',
+            'I should have known earlier,',
+            'that dreams are meant to fade,',
+            'all but pain was left to feel,',
+            'trust me,',
+            'an ended regret,',
+            'beats an unfinished fairy tale'
+        ];
+
+        const state = {
+            started: false,
+            creatorMode: false,
+            currentLine: -1,
+            lineTimers: []
+        };
+
+        const els = {
+            video: document.getElementById('bg-video'),
+            lineText: document.getElementById('line-text'),
+            final: document.getElementById('final-text'),
+            startOverlay: document.getElementById('start-overlay'),
+            startBtn: document.getElementById('start-btn'),
+            bsodClose: document.getElementById('bsod-close'),
+            farewellScreen: document.getElementById('farewell-screen'),
+            confirmDialog: document.getElementById('confirm-dialog'),
+            confirmYes: document.getElementById('confirm-yes'),
+            confirmNo: document.getElementById('confirm-no'),
+            music: document.getElementById('bg-music'),
+            zapAudio: document.getElementById('zap-audio'),
+            whiteNoise: document.getElementById('white-noise'),
+            ocean: document.getElementById('ocean'),
+            finalCrash: document.getElementById('final-crash'),
+            crashProgress: document.getElementById('final-crash-progress'),
+            codeScreen: document.getElementById('code-screen'),
+            codeContent: document.getElementById('code-content'),
+            codeCursor: document.getElementById('code-cursor')
+        };
+
+        function init() {
+            const params = new URLSearchParams(location.search);
+            state.creatorMode = params.get('creator') === CONFIG.creatorKey;
+            const resetMode = params.get('reset') === CONFIG.creatorKey;
+
+            if (resetMode) {
+                localStorage.removeItem(CONFIG.storageKey);
+            }
+
+            if (!state.creatorMode && localStorage.getItem(CONFIG.storageKey) === '1') {
+                els.startOverlay.classList.add('hidden');
+                showFarewell();
+                return;
+            }
+
+            bindEvents();
+        }
+
+        function bindEvents() {
+            els.startBtn.addEventListener('click', startExperience);
+        }
+
+        function showConfirm() {
+            els.confirmDialog.classList.add('visible');
+        }
+
+        function hideConfirm() {
+            els.confirmDialog.classList.remove('visible');
+        }
+
+        function confirmExit() {
+            els.confirmDialog.classList.remove('visible');
+            startExperience();
+        }
+
+        function showFarewell() {
+            els.farewellScreen.classList.add('visible');
+        }
+
+        function startExperience() {
+            if (state.started) return;
+            state.started = true;
+
+            if (!state.creatorMode) {
+                localStorage.setItem(CONFIG.storageKey, '1');
+            }
+
+            // 蓝屏故障式切换到视频
+            startGlitchTransition();
+        }
+
+        function startGlitchTransition() {
+            const overlay = els.startOverlay;
+            const video = els.video;
+
+            // 预加载视频
+            video.currentTime = 0;
+
+            const glitchFilters = [
+                'invert(1) hue-rotate(180deg)',
+                'hue-rotate(90deg) saturate(3) contrast(2)',
+                'invert(0.8) sepia(1) hue-rotate(270deg)',
+                'hue-rotate(45deg) saturate(0) contrast(3) brightness(1.5)',
+                'invert(0.5) hue-rotate(310deg) saturate(4)'
+            ];
+
+            let gi = 0;
+            // 蓝屏开始故障闪烁
+            const flashInterval = setInterval(() => {
+                overlay.style.filter = glitchFilters[gi % glitchFilters.length];
+                overlay.style.transform = `translate(${(Math.random()-0.5)*8}px, ${(Math.random()-0.5)*8}px)`;
+                zap(0.15);
+                gi++;
+            }, 60);
+
+            // 4次闪烁后蓝屏消失，视频以故障状态出现
+            setTimeout(() => {
+                clearInterval(flashInterval);
+                overlay.style.filter = '';
+                overlay.style.transform = '';
+                overlay.classList.add('hidden');
+
+                // 视频开始播放，带故障效果
+                video.style.filter = glitchFilters[0];
+                video.play().catch(() => {});
+                playMusic();
+
+                let vi = 1;
+                const videoGlitch = setInterval(() => {
+                    video.style.filter = glitchFilters[vi % glitchFilters.length];
+                    zap(0.18);
+                    vi++;
+                }, 80);
+
+                // 1.2秒后恢复正常，开始文字时间线
+                setTimeout(() => {
+                    clearInterval(videoGlitch);
+                    video.style.filter = '';
+                    els.video.addEventListener('timeupdate', onTimeUpdate);
+                    els.video.addEventListener('ended', onVideoEnded);
+                    scheduleLines();
+                    schedulePlaybackGlitches();
+                }, 1200);
+            }, 400);
+        }
+
+        function schedulePlaybackGlitches() {
+            const delays = [2000, 9000, 12000];
+            let elapsed = 0;
+
+            delays.forEach((delay) => {
+                elapsed += delay;
+                setTimeout(() => {
+                    signalGlitch();
+                }, elapsed);
+            });
+        }
+
+        function signalGlitch() {
+            const video = els.video;
+            const overlay = document.querySelector('.dark-overlay');
+            let pulses = 0;
+            const maxPulses = 6;
+
+            function pulse() {
+                if (pulses >= maxPulses) {
+                    // 恢复
+                    video.style.transform = '';
+                    video.style.filter = '';
+                    video.style.opacity = '';
+                    if (overlay) overlay.style.opacity = '';
+                    return;
+                }
+                // 信号丢失：画面跳动 + 横纹 + 亮度跳变 + 短暂冻结
+                const shiftX = (Math.random() - 0.5) * 12;
+                const shiftY = (Math.random() - 0.5) * 8;
+                video.style.transform = `translate(${shiftX}px, ${shiftY}px)`;
+                video.style.opacity = 0.4 + Math.random() * 0.5;
+                video.style.filter = `brightness(${0.3 + Math.random() * 1.2}) contrast(${1 + Math.random() * 1.5})`;
+                zap(0.2);
+
+                // 偶尔冻结一帧
+                if (Math.random() > 0.6 && pulses > 0) {
+                    video.pause();
+                    setTimeout(() => video.play().catch(() => {}), 50);
+                }
+
+                pulses++;
+                setTimeout(pulse, 50 + Math.random() * 60);
+            }
+            pulse();
+        }
+
+        function playVideo() {
+            if (!els.video) return;
+            els.video.currentTime = 0;
+            els.video.play().catch(() => {});
+            els.video.addEventListener('timeupdate', onTimeUpdate);
+            els.video.addEventListener('ended', onVideoEnded);
+            if (els.video.readyState >= 1) {
+                scheduleLines();
+            } else {
+                els.video.addEventListener('loadedmetadata', scheduleLines);
+            }
+        }
+
+        function scheduleLines() {
+            const dur = els.video.duration;
+            if (!dur) return;
+            // 每句: 打字时间 + 2秒停留
+            // 估算打字时间: 每字约80ms
+            state.lineTimers.forEach(t => clearTimeout(t));
+            state.lineTimers = [];
+
+            let cumDelay = 0;
+            for (let i = 0; i < LINES.length; i++) {
+                const text = LINES[i];
+                const typeDur = text.length * 35 + 400; // 打字+闪烁过渡
+                const t = setTimeout(() => showLine(i), cumDelay);
+                state.lineTimers.push(t);
+                cumDelay += typeDur + 2000; // 打完停2秒再下一句
+            }
+            // 最后一句打完+停3秒后进入故障
+            const stutterTimer = setTimeout(() => {
+                els.video.pause();
+                els.video.removeEventListener('ended', onVideoEnded);
+                els.lineText.classList.remove('visible');
+                stutterEffect();
+            }, cumDelay + 1000);
+            state.lineTimers.push(stutterTimer);
+        }
+
+        function showLine(index) {
+            if (index === state.currentLine) return;
+            const text = LINES[index];
+            if (state.currentLine >= 0) {
+                flickerTransition(() => {
+                    typeLine(text);
+                });
+            } else {
+                typeLine(text);
+            }
+            state.currentLine = index;
+        }
+
+        function typeLine(text) {
+            els.lineText.textContent = '';
+            els.lineText.classList.add('visible');
+            let i = 0;
+            function typeNext() {
+                if (i >= text.length) return;
+                els.lineText.textContent += text[i];
+                if (text[i] !== ' ') zap(0.05);
+                i++;
+                if (i < text.length) {
+                    setTimeout(typeNext, 20 + Math.random() * 25);
+                }
+            }
+            typeNext();
+        }
+
+        function flickerTransition(onDone) {
+            const colors = [
+                '#e85d4e', '#4ec7e8', '#e84ec7', '#c7e84e', '#4ee87a', '#e8c74e', '#9b4ee8'
+            ];
+            let pulses = 0;
+            const maxPulses = 9;
+
+            function pulse() {
+                if (pulses >= maxPulses) {
+                    els.lineText.style.transform = 'translate(-50%, -50%)';
+                    els.lineText.style.color = '';
+                    els.lineText.style.opacity = '';
+                    onDone();
+                    els.lineText.classList.add('visible');
+                    return;
+                }
+                const visible = pulses % 2 === 0;
+                if (visible) {
+                    const color = colors[Math.floor(Math.random() * colors.length)];
+                    const shiftX = (Math.random() - 0.5) * 6;
+                    const shiftY = (Math.random() - 0.5) * 4;
+                    els.lineText.style.color = color;
+                    els.lineText.style.transform = `translate(-50%, -50%) translate(${shiftX}px, ${shiftY}px)`;
+                    els.lineText.style.opacity = 1;
+                    zap(0.12);
+                } else {
+                    els.lineText.style.opacity = 0;
+                }
+                pulses++;
+                setTimeout(pulse, 40 + Math.random() * 30);
+            }
+            els.lineText.classList.remove('visible');
+            pulse();
+        }
+
+        function playMusic() {
+            if (!els.music) return;
+            els.music.volume = 0.25;
+            els.music.play().catch(() => {});
+
+            // 白噪音 + 海浪（Web Audio API 生成）
+            startAmbient();
+        }
+
+        let audioCtx = null;
+        let ambientNodes = [];
+
+        function startAmbient() {
+            try {
+                audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            } catch(e) { return; }
+
+            // 白噪音
+            const noiseBuf = audioCtx.createBuffer(1, audioCtx.sampleRate * 2, audioCtx.sampleRate);
+            const data = noiseBuf.getChannelData(0);
+            for (let i = 0; i < data.length; i++) {
+                data[i] = Math.random() * 2 - 1;
+            }
+            const noiseSrc = audioCtx.createBufferSource();
+            noiseSrc.buffer = noiseBuf;
+            noiseSrc.loop = true;
+
+            const noiseFilter = audioCtx.createBiquadFilter();
+            noiseFilter.type = 'lowpass';
+            noiseFilter.frequency.value = 800;
+
+            const noiseGain = audioCtx.createGain();
+            noiseGain.gain.value = 0.08;
+
+            noiseSrc.connect(noiseFilter);
+            noiseFilter.connect(noiseGain);
+            noiseGain.connect(audioCtx.destination);
+            noiseSrc.start();
+            ambientNodes.push(noiseSrc);
+
+            // 海浪：用低频振荡器模拟波浪起伏
+            const waveOsc = audioCtx.createOscillator();
+            waveOsc.type = 'sine';
+            waveOsc.frequency.value = 0.1;
+
+            const waveGain = audioCtx.createGain();
+            waveGain.gain.value = 0;
+
+            // 第二层：更高频的波浪拍打
+            const waveOsc2 = audioCtx.createOscillator();
+            waveOsc2.type = 'sine';
+            waveOsc2.frequency.value = 0.18;
+
+            const waveGain2 = audioCtx.createGain();
+            waveGain2.gain.value = 0;
+
+            // 白噪音经过 LFO 调制 = 海浪声
+            const waveNoise = audioCtx.createBufferSource();
+            waveNoise.buffer = noiseBuf;
+            waveNoise.loop = true;
+
+            const waveFilter = audioCtx.createBiquadFilter();
+            waveFilter.type = 'bandpass';
+            waveFilter.frequency.value = 300;
+            waveFilter.Q.value = 0.5;
+
+            const waveNoiseGain = audioCtx.createGain();
+            waveNoiseGain.gain.value = 0;
+
+            waveOsc.connect(waveGain);
+            waveGain.connect(waveNoiseGain.gain);
+
+            waveOsc2.connect(waveGain2);
+            waveGain2.connect(waveNoiseGain.gain);
+
+            waveNoise.connect(waveFilter);
+            waveFilter.connect(waveNoiseGain);
+            waveNoiseGain.connect(audioCtx.destination);
+
+            waveOsc.start();
+            waveOsc2.start();
+            waveNoise.start();
+
+            // 设置基础音量
+            setTimeout(() => {
+                waveGain.gain.linearRampToValueAtTime(0.12, audioCtx.currentTime + 3);
+                waveGain2.gain.linearRampToValueAtTime(0.06, audioCtx.currentTime + 3);
+                waveNoiseGain.gain.linearRampToValueAtTime(0.15, audioCtx.currentTime + 3);
+            }, 100);
+
+            ambientNodes.push(
+                { src: waveOsc, gain: waveGain },
+                { src: waveOsc2, gain: waveGain2 },
+                { src: waveNoise, gain: waveNoiseGain }
+            );
+        }
+
+        function stopAmbient() {
+            if (!audioCtx) return;
+            try {
+                const now = audioCtx.currentTime;
+                ambientNodes.forEach(node => {
+                    if (node.gain) {
+                        node.gain.gain.cancelScheduledValues(now);
+                        node.gain.gain.setValueAtTime(node.gain.gain.value, now);
+                        node.gain.gain.linearRampToValueAtTime(0, now + 7);
+                    }
+                    if (node.src && node.src.stop) {
+                        setTimeout(() => { try { node.src.stop(); } catch(e){} }, 7200);
+                    }
+                });
+            } catch(e) {}
+        }
+
+        function onTimeUpdate() {
+            // 进度条已移除，仅保留事件用于后续逻辑
+        }
+
+        function zap(intensity) {
+            // 播放用户手搓的电流音（缩短时长）
+            if (els.zapAudio) {
+                try {
+                    els.zapAudio.currentTime = 0;
+                    els.zapAudio.volume = Math.min(1, ((intensity || 0.15) * 0.8) + 0.05);
+                    els.zapAudio.playbackRate = 1.8;
+                    els.zapAudio.play().catch(() => {});
+                    // 80ms后强制停止
+                    clearTimeout(els._zapTimer);
+                    els._zapTimer = setTimeout(() => {
+                        try { els.zapAudio.pause(); } catch(e) {}
+                    }, 80);
+                } catch(e) {}
+            }
+            // 叠加极轻的生成杂音
+            if (!audioCtx) return;
+            try {
+                const dur = 0.03 + Math.random() * 0.04;
+                const now = audioCtx.currentTime;
+
+                const buf = audioCtx.createBuffer(1, audioCtx.sampleRate * dur, audioCtx.sampleRate);
+                const data = buf.getChannelData(0);
+                for (let i = 0; i < data.length; i++) {
+                    data[i] = Math.random() * 2 - 1;
+                }
+                const src = audioCtx.createBufferSource();
+                src.buffer = buf;
+
+                const filter = audioCtx.createBiquadFilter();
+                filter.type = 'bandpass';
+                filter.frequency.value = 6000 + Math.random() * 2000;
+                filter.Q.value = 0.5;
+
+                const filter2 = audioCtx.createBiquadFilter();
+                filter2.type = 'highpass';
+                filter2.frequency.value = 5000;
+
+                const gain = audioCtx.createGain();
+                const vol = (intensity || 0.15) * 0.06;
+                gain.gain.setValueAtTime(vol, now);
+                gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+
+                src.connect(filter);
+                filter.connect(filter2);
+                filter2.connect(gain);
+                gain.connect(audioCtx.destination);
+                src.start(now);
+                src.stop(now + dur);
+            } catch(e) {}
+        }
+
+        function zapLoud() {
+            zap(0.7);
+            setTimeout(() => zap(0.6), 15);
+            setTimeout(() => zap(0.5), 30);
+        }
+
+        function codeBlip() {
+            if (!audioCtx) return;
+            try {
+                const now = audioCtx.currentTime;
+                const osc = audioCtx.createOscillator();
+                osc.type = 'square';
+                osc.frequency.value = 1800 + Math.random() * 400;
+                const gain = audioCtx.createGain();
+                gain.gain.setValueAtTime(0.03, now);
+                gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.02);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start(now);
+                osc.stop(now + 0.025);
+            } catch(e) {}
+        }
+
+        function onVideoEnded() {
+            state.lineTimers.forEach(t => clearTimeout(t));
+            els.lineText.classList.remove('visible');
+            els.video.playbackRate = 1;
+            stutterEffect();
+        }
+
+        function stutterEffect() {
+            const filters = [
+                'hue-rotate(90deg) saturate(3) contrast(1.8)',
+                'invert(0.6) hue-rotate(180deg) saturate(0.3)',
+                'hue-rotate(270deg) contrast(2.5) brightness(1.5) saturate(2)',
+                'invert(0.9) hue-rotate(45deg) contrast(3)',
+                'hue-rotate(135deg) saturate(4) brightness(1.3) contrast(2)',
+                'sepia(0.8) hue-rotate(200deg) saturate(3) contrast(2.5)',
+                'hue-rotate(310deg) invert(0.4) saturate(0.2) contrast(3)',
+                'sepia(0.5) hue-rotate(90deg) saturate(5) contrast(1.8) brightness(1.5)'
+            ];
+            let fi = 0;
+            function nextFilter() {
+                els.video.style.filter = filters[fi % filters.length];
+                zap(0.25);
+                fi++;
+            }
+            const phases = [
+                { delay: 600, action: () => { els.video.currentTime = Math.max(0, els.video.duration - 0.15); els.video.playbackRate = 2.5; els.video.play().catch(()=>{}); nextFilter(); } },
+                { delay: 200, action: () => { els.video.pause(); nextFilter(); } },
+                { delay: 400, action: () => { els.video.playbackRate = 3; els.video.play().catch(()=>{}); nextFilter(); } },
+                { delay: 150, action: () => { els.video.pause(); nextFilter(); } },
+                { delay: 500, action: () => { els.video.currentTime = Math.max(0, els.video.duration - 0.08); els.video.playbackRate = 4; els.video.play().catch(()=>{}); nextFilter(); } },
+                { delay: 100, action: () => { els.video.pause(); nextFilter(); } },
+                { delay: 350, action: () => { els.video.playbackRate = 1.5; els.video.play().catch(()=>{}); nextFilter(); } },
+                { delay: 200, action: () => { els.video.pause(); nextFilter(); } },
+                { delay: 300, action: () => { els.video.style.filter = ''; els.video.classList.add('frozen'); zapLoud(); showCrash(); } }
+            ];
+            let i = 0;
+            function next() {
+                if (i >= phases.length) return;
+                const phase = phases[i++];
+                setTimeout(() => { phase.action(); next(); }, phase.delay);
+            }
+            els.video.pause();
+            setTimeout(() => { els.video.playbackRate = 2.5; els.video.play().catch(()=>{}); nextFilter(); next(); }, 800);
+        }
+
+        function showFinal() {
+            els.final.classList.add('visible');
+            if (!state.creatorMode) {
+                localStorage.setItem(CONFIG.storageKey, '1');
+            }
+            // 等音乐结束后3秒进入代码环节
+            const onMusicEnd = () => {
+                setTimeout(() => {
+                    els.final.classList.remove('visible');
+                    showCrash();
+                }, 3000);
+            };
+            if (els.music && !els.music.paused) {
+                els.music.addEventListener('ended', onMusicEnd, { once: true });
+                // 兜底：如果音乐超过30秒还没结束，也继续
+                setTimeout(() => {
+                    if (els.music && !els.music.paused) {
+                        els.music.removeEventListener('ended', onMusicEnd);
+                        els.music.pause();
+                        onMusicEnd();
+                    }
+                }, 30000);
+            } else {
+                onMusicEnd();
+            }
+        }
+
+        function showCrash() {
+            els.finalCrash.classList.add('visible');
+            if (!state.creatorMode) {
+                localStorage.setItem(CONFIG.storageKey, '1');
+            }
+            let pct = 0;
+            const interval = setInterval(() => {
+                pct += Math.floor(Math.random() * 8) + 3;
+                if (pct >= 100) {
+                    pct = 100;
+                    clearInterval(interval);
+                }
+                els.crashProgress.textContent = pct + '% complete';
+            }, 80);
+            setTimeout(() => {
+                els.finalCrash.classList.remove('visible');
+                setTimeout(showCode, 2000);
+            }, 2000);
+        }
+
+        function showCode() {
+            stopAmbient();
+            els.codeScreen.classList.add('visible');
+            const code = [
+                { text: '// farewell.coffee', cls: 'code-comment' },
+                { text: '// the last program i will ever write for you', cls: 'code-comment' },
+                { text: '', cls: '' },
+                { text: 'final farewell = () => {', cls: 'code-normal' },
+                { text: '  const message = "Je t\'aimé,";', cls: 'code-string' },
+                { text: '  const apology = "mais je suis désolé";', cls: 'code-string' },
+                { text: '', cls: '' },
+                { text: '  // i tried to compile', cls: 'code-comment' },
+                { text: '  // every version of us', cls: 'code-comment' },
+                { text: '  // into something that works', cls: 'code-comment' },
+                { text: '', cls: '' },
+                { text: '  try {', cls: 'code-normal' },
+                { text: '    return message + " " + apology;', cls: 'code-string' },
+                { text: '  } catch (e) {', cls: 'code-normal' },
+                { text: '    // there was never a version', cls: 'code-comment' },
+                { text: '    // that compiled', cls: 'code-comment' },
+                { text: '    return undefined;', cls: 'code-string' },
+                { text: '  }', cls: 'code-normal' },
+                { text: '};', cls: 'code-normal' },
+                { text: '', cls: '' },
+                { text: 'farewell();', cls: 'code-normal' },
+                { text: '', cls: '' },
+                { text: '// undefined', cls: 'code-comment' },
+                { text: '// the ending i waited was never there', cls: 'code-comment' },
+                { text: '// it was never anywhere', cls: 'code-comment' },
+                { text: '', cls: '' },
+                { text: '// so i stopped', cls: 'code-comment' },
+                { text: '', cls: '' },
+                { text: '', cls: '' },
+                { text: 'may u all the best', cls: 'code-normal' }
+            ];
+            let lineIdx = 0;
+            let charIdx = 0;
+            let currentDiv = null;
+
+            function typeNext() {
+                if (lineIdx >= code.length) {
+                    els.codeCursor.style.display = 'inline';
+                    return;
+                }
+                const line = code[lineIdx];
+
+                if (charIdx === 0) {
+                    currentDiv = document.createElement('div');
+                    currentDiv.className = 'code-line ' + line.cls;
+                    els.codeContent.appendChild(currentDiv);
+                }
+
+                if (charIdx < line.text.length) {
+                    currentDiv.textContent += line.text[charIdx];
+                    if (line.text[charIdx] !== ' ' && line.text[charIdx] !== '\n') {
+                        codeBlip();
+                    }
+                    charIdx++;
+                    setTimeout(typeNext, 45 + Math.random() * 35);
+                } else {
+                    lineIdx++;
+                    charIdx = 0;
+                    setTimeout(typeNext, 200 + Math.random() * 150);
+                }
+            }
+            typeNext();
+        }
+
+        init();
+    </script>
+
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #0a0a0f;
+        font-family: "DotGothic16", "Share Tech Mono", monospace;
+      }
+
+      #app {
+        position: relative;
+        width: 100vw;
+        height: 100vh;
+        overflow: hidden;
+        background: #0a0a0f;
+      }
+
+      .bg-video {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 1;
+      }
+      .bg-video.frozen {
+        filter: brightness(0.3) saturate(0.4);
+      }
+
+      .dark-overlay {
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.6);
+        pointer-events: none;
+        z-index: 2;
+      }
+
+      .vignette {
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(ellipse at center, transparent 45%, rgba(10, 10, 15, 0.65) 100%);
+        pointer-events: none;
+        z-index: 3;
+      }
+
+      .grain {
+        position: absolute;
+        inset: 0;
+        opacity: 0.06;
+        pointer-events: none;
+        z-index: 4;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+        animation: grainmove 0.5s steps(4) infinite;
+      }
+      @keyframes grainmove {
+        0%, 100% { transform: translate(0, 0); }
+        25% { transform: translate(-1%, 1%); }
+        50% { transform: translate(1%, -1%); }
+        75% { transform: translate(-1%, -1%); }
+      }
+
+      .progress-ring {
+        position: absolute;
+        bottom: 48px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 120px;
+        height: 2px;
+        background: rgba(245, 240, 232, 0.12);
+        border-radius: 1px;
+        overflow: hidden;
+        z-index: 10;
+      }
+      .progress-fill {
+        height: 100%;
+        width: 0%;
+        background: linear-gradient(90deg, #f4a261, #e85d4e);
+        transition: width 0.3s linear;
+      }
+
+      .line-text {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 12;
+        text-align: center;
+        color: rgba(245, 240, 232, 0.92);
+        opacity: 0;
+        pointer-events: none;
+        width: 90%;
+        max-width: 600px;
+        font-size: clamp(1.8rem, 6vw, 3rem);
+        font-weight: 400;
+        letter-spacing: 0.08em;
+        line-height: 1.5;
+        text-shadow: 0 2px 24px rgba(10, 10, 15, 0.65);
+        font-family: "DotGothic16", monospace;
+      }
+      .line-text.visible {
+        opacity: 1;
+      }
+
+      .final-text {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        z-index: 30;
+        background: transparent;
+        opacity: 0;
+        pointer-events: none;
+        text-align: center;
+        padding: 24px;
+      }
+      .final-text.visible {
+        opacity: 1;
+        pointer-events: auto;
+      }
+      .final-text .fr-line {
+        font-size: clamp(1.6rem, 5.5vw, 3rem);
+        font-weight: 500;
+        letter-spacing: 0.02em;
+        line-height: 1.6;
+        color: rgba(245, 240, 232, 0.9);
+        font-family: "Share Tech Mono", monospace;
+        opacity: 0;
+        text-shadow: 0 2px 30px rgba(0, 0, 0, 0.8);
+      }
+      .final-text.visible .fr-line {
+        animation: flicker 1.8s steps(1) forwards;
+      }
+      @keyframes flicker {
+        0% { opacity: 0; }
+        15% { opacity: 1; }
+        22% { opacity: 0; }
+        45% { opacity: 1; }
+        52% { opacity: 0; }
+        100% { opacity: 1; }
+      }
+
+      .crash-screen {
+        position: absolute;
+        inset: 0;
+        z-index: 40;
+        background: #0078d7;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 60px 10vw;
+        opacity: 1;
+        transition: opacity 0.6s ease;
+      }
+      .crash-screen.hidden {
+        opacity: 0;
+        pointer-events: none;
+      }
+
+      .bsod-close {
+        position: absolute;
+        top: 24px;
+        right: 24px;
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        color: rgba(255, 255, 255, 0.5);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 4px;
+        transition: all 0.2s;
+      }
+      .bsod-close:hover {
+        color: #fff;
+        border-color: rgba(255, 255, 255, 0.8);
+        background: rgba(255, 255, 255, 0.1);
+      }
+      .close-icon {
+        width: 18px;
+        height: 18px;
+      }
+
+      .bsod-body {
+        max-width: 580px;
+      }
+      .bsod-emoji {
+        font-size: clamp(3rem, 10vw, 5rem);
+        font-weight: 400;
+        line-height: 1;
+        margin-bottom: 24px;
+        font-family: "Share Tech Mono", monospace;
+      }
+      .bsod-message {
+        font-size: clamp(1.1rem, 3.5vw, 1.6rem);
+        line-height: 1.5;
+        color: #fff;
+        margin-bottom: 16px;
+        font-family: "Share Tech Mono", monospace;
+      }
+      .bsod-sub {
+        font-size: clamp(0.85rem, 2.5vw, 1rem);
+        line-height: 1.5;
+        color: rgba(255, 255, 255, 0.7);
+        margin-bottom: 24px;
+        font-family: "Share Tech Mono", monospace;
+      }
+      .bsod-progress {
+        font-size: 0.9rem;
+        color: rgba(255, 255, 255, 0.5);
+        font-family: "Share Tech Mono", monospace;
+      }
+
+      .bsod-hint {
+        margin-top: 18px;
+        font-size: 0.85rem;
+        color: rgba(255, 255, 255, 0.6);
+        font-family: "Share Tech Mono", monospace;
+        letter-spacing: 0.5px;
+      }
+
+      .bsod-footer {
+        margin-top: 48px;
+      }
+      .bsod-continue {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 28px;
+        background: transparent;
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        color: #fff;
+        font-size: 1rem;
+        font-family: "Share Tech Mono", monospace;
+        cursor: pointer;
+        transition: all 0.2s;
+        text-transform: lowercase;
+      }
+      .bsod-continue:hover {
+        background: rgba(255, 255, 255, 0.15);
+        border-color: rgba(255, 255, 255, 0.8);
+      }
+      .bsod-continue:hover .arrow-icon {
+        transform: translateX(4px);
+      }
+      .arrow-icon {
+        width: 16px;
+        height: 16px;
+        transition: transform 0.2s;
+      }
+
+      .farewell-screen {
+        position: absolute;
+        inset: 0;
+        z-index: 50;
+        background: #0a0a0f;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 1.5s ease;
+      }
+      .farewell-screen.visible {
+        opacity: 1;
+        pointer-events: auto;
+      }
+      .farewell-text {
+        font-size: clamp(1.5rem, 5vw, 2.5rem);
+        color: rgba(245, 240, 232, 0.4);
+        font-family: "Share Tech Mono", monospace;
+        letter-spacing: 0.15em;
+      }
+
+      .confirm-dialog {
+        position: absolute;
+        inset: 0;
+        z-index: 60;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(0, 0, 0, 0.7);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s ease;
+      }
+      .confirm-dialog.visible {
+        opacity: 1;
+        pointer-events: auto;
+      }
+      .confirm-box {
+        background: #1a1a24;
+        border: 1px solid #333340;
+        padding: 32px 40px;
+        text-align: center;
+        max-width: 400px;
+      }
+      .confirm-text {
+        color: rgba(245, 240, 232, 0.85);
+        font-size: 0.95rem;
+        font-family: "Share Tech Mono", monospace;
+        line-height: 1.5;
+        margin-bottom: 24px;
+      }
+      .confirm-actions {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+      }
+      .confirm-yes, .confirm-no {
+        padding: 8px 24px;
+        border: 1px solid rgba(245, 240, 232, 0.3);
+        background: transparent;
+        color: rgba(245, 240, 232, 0.8);
+        font-family: "Share Tech Mono", monospace;
+        font-size: 0.9rem;
+        cursor: pointer;
+        transition: all 0.2s;
+      }
+      .confirm-yes:hover {
+        background: rgba(232, 93, 78, 0.2);
+        border-color: rgba(232, 93, 78, 0.6);
+        color: #e85d4e;
+      }
+      .confirm-no:hover {
+        background: rgba(245, 240, 232, 0.1);
+        border-color: rgba(245, 240, 232, 0.5);
+        color: #f5f0e8;
+      }
+
+      .hidden { display: none !important; }
+
+      .final-crash {
+        position: absolute;
+        inset: 0;
+        z-index: 35;
+        background: #0078d7;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 60px 10vw;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.15s steps(2);
+      }
+      .final-crash.visible {
+        opacity: 1;
+      }
+      .final-crash-emoji {
+        font-size: clamp(3rem, 10vw, 5rem);
+        color: #fff;
+        margin-bottom: 24px;
+        font-family: "Share Tech Mono", monospace;
+      }
+      .final-crash-msg {
+        font-size: clamp(1rem, 3vw, 1.4rem);
+        color: #fff;
+        margin-bottom: 12px;
+        font-family: "Share Tech Mono", monospace;
+        max-width: 600px;
+      }
+      .final-crash-sub {
+        font-size: clamp(0.8rem, 2vw, 0.95rem);
+        color: rgba(255, 255, 255, 0.7);
+        margin-bottom: 24px;
+        font-family: "Share Tech Mono", monospace;
+      }
+      .final-crash-progress {
+        font-size: 0.9rem;
+        color: rgba(255, 255, 255, 0.5);
+        margin-bottom: 16px;
+        font-family: "Share Tech Mono", monospace;
+      }
+      .final-crash-stop {
+        font-size: 0.85rem;
+        color: rgba(255, 255, 255, 0.4);
+        font-family: "Share Tech Mono", monospace;
+      }
+
+      .code-screen {
+        position: absolute;
+        inset: 0;
+        z-index: 36;
+        background: #0a0a0f;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.2s steps(1);
+        overflow: auto;
+        padding: 40px 5vw;
+        font-family: "Share Tech Mono", monospace;
+      }
+      .code-screen.visible {
+        opacity: 1;
+        pointer-events: auto;
+      }
+      .code-content {
+        max-width: 700px;
+        margin: 0 auto;
+      }
+      .code-line {
+        font-size: clamp(0.7rem, 2vw, 0.9rem);
+        line-height: 1.8;
+        white-space: pre;
+      }
+      .code-comment {
+        color: #4a5060;
+      }
+      .code-normal {
+        color: #c8c8d0;
+      }
+      .code-string {
+        color: #e8a070;
+      }
+      .code-cursor {
+        display: none;
+        color: #e85d4e;
+        font-size: clamp(0.7rem, 2vw, 0.9rem);
+        margin-top: 8px;
+        animation: cursorblink 0.6s steps(1) infinite;
+      }
+      @keyframes cursorblink {
+        0%, 50% { opacity: 1; }
+        51%, 100% { opacity: 0; }
+      }
+    </style>
+</body>
+</html>
